@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Next Play | PS5 & Controllers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Next Play</h1>
+  <p>Ready for the Next Level</p>
+</header>
+
+<section class="hero">
+  <h2>PS5 & Controllers op voorraad</h2>
+  <p>Nieuw • Verzegeld • Betrouwbaar</p>
+  <a href="#producten" class="btn">Bekijk producten</a>
+</section>
+
+<section id="producten" class="products">
+  <h2>Onze producten</h2>
+
+  <div class="product">
+    <h3>PlayStation 5 – Disc Edition</h3>
+    <p>✔ Nieuw & sealed<br>✔ Origineel product<br>✔ Garantie inbegrepen</p>
+    <span class="price">€549</span>
+    <a href="#contact" class="btn small">Bestel</a>
+  </div>
+
+  <div class="product">
+    <h3>PlayStation 5 – Digital Edition</h3>
+    <p>✔ Nieuw & sealed<br>✔ Snelle levering<br>✔ Garantie inbegrepen</p>
+    <span class="price">€479</span>
+    <a href="#contact" class="btn small">Bestel</a>
+  </div>
+
+  <div class="product">
+    <h3>PS5 DualSense Controller</h3>
+    <p>✔ Origineel<br>✔ Meerdere kleuren<br>✔ Nieuw</p>
+    <span class="price">€69</span>
+    <a href="#contact" class="btn small">Bestel</a>
+  </div>
+</section>
+
+<section class="trust">
+  <h2>Waarom Next Play?</h2>
+  <ul>
+    <li>✔ Alleen nieuwe en verzegelde producten</li>
+    <li>✔ Snelle communicatie</li>
+    <li>✔ Betrouwbare levering</li>
+    <li>✔ Gaming-focused shop</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Bestellen of vragen?</h2>
+  <p>Neem direct contact op:</p>
+  <a href="https://wa.me/31600000000" class="btn">WhatsApp</a>
+  <p class="small">Of Instagram DM: <strong>@nextplay</strong></p>
+</section>
+
+<footer>
+  <p>© 2026 Next Play</p>
+</
